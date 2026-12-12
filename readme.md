@@ -75,7 +75,7 @@ embryo\_graph\_project/
 
 │
 
-├── src/       
+├── src/
 
 &#x20;      |── graph\_analysis        Python code for generating graphs and the metas
 
@@ -119,17 +119,19 @@ See individual scripts for their functionality and execution instructions.
 
 Selected figures and visualisations are available in the figs/ directory.
 
+!\[Meta\_graph](figs/meta\_graph5.png)
+
 
 
 ##### Requirements
 
 
 
-To run this code you need to have geng from Nauty installed on your computer. 
+To run this code you need to have geng from Nauty installed on your computer.
 
 To do so, go to \[link](https://pallini.di.uniroma1.it/) and download nauty and Traces
 
-as per the instructions. 
+as per the instructions.
 
 
 
