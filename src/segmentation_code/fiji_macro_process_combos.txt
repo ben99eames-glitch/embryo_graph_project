@@ -1,0 +1,52 @@
+// Choose input and output directories (this may not be needed as it seems to ask again)
+inputDir = getDirectory("Choose Input Directory");
+outputDir = getDirectory("Choose Output Directory");
+
+// Get list of files
+list = getFileList(inputDir);
+
+// Define the parameter arrays you want to test
+medianRadiiX = newArray(0, 1.0, 2.0, 4.0); // X radius for Median 3D
+medianRadiiY = newArray(0, 1.0, 2.0, 4.0); // Y radius for Median 3D
+medianRadiiZ = newArray(0, 1.0, 1.5, 2.0); // Z radius for Median 3D
+rollingBalls = newArray(0, 20, 50);    // Rolling ball radius for Subtract Background
+
+setBatchMode(true); 
+
+for (i = 0; i < list.length; i++) {
+    if (endsWith(list[i], ".tif") || endsWith(list[i], ".tiff")) {
+       
+        // Loop through all combinations
+        for (x = 0; x < medianRadiiX.length; x++) {
+            for (z = 0; z < medianRadiiZ.length; z++) {
+                for (b = 0; b < rollingBalls.length; b++) {
+                   
+                    // Open the original image inside the loop to reset changes
+                    open(inputDir + list[i]);
+                    title = getTitle();
+                    baseName = File.nameWithoutExtension;
+                   
+                    radX = medianRadiiX[x];
+                    radY = medianRadiiY[x]; // Should match X
+                    radZ = medianRadiiZ[z];
+                    ball = rollingBalls[b];
+                   
+                    // 1. Apply Median 3D filter
+                    run("Median 3D...", "x=" + radX + " y=" + radY + " z=" + radZ);
+                   
+                    // 2. Apply Subtract Background (processes all slices in Z-stack)
+                    run("Subtract Background...", "rolling=" + ball + " stack");
+                   
+                    // Create a unique filename
+                    newName = baseName + "_medX" + radX + "_medZ" + radZ + "_sub" + ball + ".tif";
+                   
+                    // Save the processed stack
+                    saveAs("Tiff", outputDir + newName);
+                    close(); // Close image to free memory
+                }
+            }
+        }
+    }
+}
+setBatchMode(false);
+print("Processing complete!");

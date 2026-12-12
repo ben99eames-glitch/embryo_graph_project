@@ -1,0 +1,11 @@
+graph_id,order,file_name,absolute_path,nodes_count,edges_count,is_connected,density
+1-0,order1,1-0.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order1\1-0.graphml,1,0,True,0.0
+2-0,order2,2-0.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order2\2-0.graphml,2,1,True,1.0
+3-0,order3,3-0.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order3\3-0.graphml,3,2,True,0.6666666666666666
+3-1,order3,3-1.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order3\3-1.graphml,3,3,True,1.0
+4-0,order4,4-0.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order4\4-0.graphml,4,3,True,0.5
+4-1,order4,4-1.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order4\4-1.graphml,4,3,True,0.5
+4-2,order4,4-2.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order4\4-2.graphml,4,4,True,0.6666666666666666
+4-3,order4,4-3.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order4\4-3.graphml,4,4,True,0.6666666666666666
+4-4,order4,4-4.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order4\4-4.graphml,4,5,True,0.8333333333333334
+4-5,order4,4-5.graphml,C:\Masters\Dissertation\2026_mtp_ben_eames\diss_code\graph_analysis\data\order4\4-5.graphml,4,6,True,1.0

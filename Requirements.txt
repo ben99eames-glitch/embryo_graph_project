@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+networkx
+scipy
+tifffile
+scikit-image
+
+Additionally you need to have geng from Nauty installed on your computer. 
+To do so, go to https://pallini.di.uniroma1.it/ and download nauty and Traces
+as per the instructions. 
