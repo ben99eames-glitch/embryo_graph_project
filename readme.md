@@ -59,7 +59,7 @@ A range of graph metrics are calculated, including:
 
 
 
-Cell connectivity networks are extracted from segmented embryo images and represented as NetworkX graphs.
+Cell connectivity networks are extracted from segmented embryo images and represented as NetworkX graphs. An instruction manual for the segmentation of early stage embryos using Cellpose and FIJI(ImageJ) (Cellpose 3D Pipeline) has been included.
 
 
 
@@ -95,7 +95,11 @@ embryo\_graph\_project/
 
 ├── requirements.txt
 
-└── .gitignore
+├── .gitignore
+
+└── Cellpose 3D Pipeline.docx
+
+
 
 
 
